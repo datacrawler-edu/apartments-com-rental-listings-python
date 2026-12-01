@@ -1,0 +1,37 @@
+[
+  {
+    "listingKey": "kcdpnyc",
+    "name": "Co/Op Tech Ridge",
+    "address": "4712 E Yager Ln, Manor, TX 78653",
+    "rentRange": "$999 - 2,504",
+    "bedRange": "1 - 2 Beds",
+    "units": [
+      {
+        "name": "All",
+        "details": [
+          {
+            "modelName": "Abstractionist (60)",
+            "beds": "1 Bed",
+            "baths": "1 Bath",
+            "area": "620SF",
+            "rentRange": "$999",
+            "availabilityText": "Now"
+          },
+          {
+            "modelName": "Minimalist (60)",
+            "beds": "1 Bed",
+            "baths": "1 Bath",
+            "area": "607 - 628SF",
+            "rentRange": "$999 - 1,331",
+            "availabilityText": "Now"
+          }
+        ]
+      }
+    ],
+    "amenities": [
+      "Pool",
+      "Fitness Center",
+      "Parking"
+    ]
+  }
+]

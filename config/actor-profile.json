@@ -1,0 +1,145 @@
+{
+  "repository": {
+    "name": "apartments-com-rental-listings-python",
+    "description": "Python examples for Apartments.com rental listings with Apify: search by city, fetch property details, and export JSON or CSV.",
+    "homepage": "https://apify.com/datascraperes/apartments-com-scraper?fpr=edudata",
+    "language": "Python",
+    "license": "MIT"
+  },
+  "actor": {
+    "displayName": "Apartments.com Rental Scraper - Prices & Units",
+    "id": "datascraperes/apartments-com-scraper",
+    "storeUrl": "https://apify.com/datascraperes/apartments-com-scraper",
+    "apiBaseUrl": "https://api.apify.com/v2/acts/datascraperes~apartments-com-scraper",
+    "description": "Collect public Apartments.com rental listings by city, property URL or listing key, with rent ranges, bedrooms, units, amenities and optional property enrichments."
+  },
+  "affiliate": {
+    "enabled": true,
+    "parameter": "fpr=edudata",
+    "actorUrl": "https://apify.com/datascraperes/apartments-com-scraper?fpr=edudata",
+    "pricingUrl": "https://apify.com/pricing?fpr=edudata"
+  },
+  "platform": {
+    "apifyFreePlan": {
+      "monthlyPrepaidUsage": "$5",
+      "renewsMonthly": true,
+      "noCreditCardRequired": true,
+      "unusedCreditsExpire": true,
+      "sourceUrl": "https://apify.com/pricing?fpr=edudata"
+    }
+  },
+  "interfaces": {
+    "web": {
+      "enabled": true,
+      "inputTab": "Input",
+      "outputTab": "Dataset",
+      "runAction": "Start",
+      "primaryInput": "location",
+      "inputLabel": "City and state",
+      "inputSummary": "Enter a city and state such as Austin, TX, choose Details or Quick, and set the maximum number of listings.",
+      "exportFormats": [
+        "JSON",
+        "CSV"
+      ]
+    },
+    "api": {
+      "enabled": true,
+      "examples": [
+        "cURL",
+        "Python",
+        "JavaScript"
+      ]
+    }
+  },
+  "seo": {
+    "primaryKeyword": "Apartments.com rental listings Python",
+    "secondaryKeywords": [
+      "Apify Apartments.com scraper API",
+      "apartment rents and units CSV export",
+      "Apartments.com property details JSON"
+    ],
+    "topics": [
+      "apartments",
+      "real-estate",
+      "rental-data",
+      "apify",
+      "python",
+      "web-scraping",
+      "api-examples"
+    ],
+    "longTailIntents": [
+      "Scrape Apartments.com rentals by city with Python",
+      "Export apartment rents, units and amenities to CSV",
+      "Get Apartments.com property details from URLs or listing keys"
+    ]
+  },
+  "content": {
+    "readmeSectionOrder": [
+      "What this repository helps you do",
+      "Example result",
+      "Run without code",
+      "Try it with Apify's free plan",
+      "Quick start for developers",
+      "Input example",
+      "Request examples",
+      "Output fields",
+      "Common use cases",
+      "Long-tail use-case sections",
+      "FAQ",
+      "Limits and pricing",
+      "Hosted version",
+      "Responsible use",
+      "Support"
+    ],
+    "exampleFiles": [
+      "examples/python/rental_listings.py",
+      "examples/python/batch_cities.py",
+      "examples/python/export_dataset.py"
+    ],
+    "faqFile": "docs/faq.md"
+  },
+  "pricing": {
+    "summary": "Pay per saved rental listing. Details mode adds the full-details event; the current price depends on the Apify plan tier.",
+    "unit": "one saved rental listing",
+    "price": "From $2.00 per 1,000 Details rows at Gold; Quick from $1.00 per 1,000 (tiers vary)"
+  },
+  "distribution": {
+    "githubUrl": "https://github.com/datacrawler-edu/apartments-com-rental-listings-python",
+    "actorToGithubUrl": "https://github.com/datacrawler-edu/apartments-com-rental-listings-python",
+    "githubToActorUrl": "https://apify.com/datascraperes/apartments-com-scraper?fpr=edudata",
+    "organizationHubUrl": "https://github.com/datacrawler-edu",
+    "firstRelease": {
+      "tag": "v0.1.0",
+      "title": "Initial public examples"
+    }
+  },
+  "examples": {
+    "inputFile": "data/sample-input.json",
+    "outputFile": "data/sample-output.json",
+    "csvFile": "data/sample-output.csv"
+  },
+  "measurement": {
+    "observationWindowDays": 30,
+    "githubSignals": [
+      "views",
+      "uniqueVisitors",
+      "clones",
+      "referrers",
+      "popularContent"
+    ],
+    "apifySignals": [
+      "users",
+      "runs",
+      "datasetItems",
+      "revenue"
+    ],
+    "searchChecks": [
+      "site:github.com/datacrawler-edu/apartments-com-rental-listings-python",
+      "Apartments.com rental listings Python"
+    ]
+  },
+  "support": {
+    "issuesUrl": "https://github.com/datacrawler-edu/apartments-com-rental-listings-python/issues",
+    "actorSupportUrl": "https://apify.com/datascraperes/apartments-com-scraper?fpr=edudata"
+  }
+}
